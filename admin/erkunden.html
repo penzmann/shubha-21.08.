@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reiter zum Erkunden · Verwaltung</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/admin.css?v=3">
+<style>
+/* nur in der Vorschau */
+.gh-banner{background:#3E2C21;color:#F2E5D7;padding:.7rem 1.2rem;font:14px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
+.gh-banner strong{color:#fff}
+.gh-banner a{color:#DCC3AA;margin-left:.4rem}
+.gh-index-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));margin-top:1.2rem}
+.gh-index-grid a{display:block;padding:1rem 1.2rem;background:#fff;border:1px solid rgba(83,59,44,.10);border-radius:16px;text-decoration:none;box-shadow:0 1px 2px rgba(83,59,44,.05),0 3px 10px rgba(83,59,44,.05);transition:transform .18s,border-color .18s}
+.gh-index-grid a:hover{transform:translateY(-2px);border-color:rgba(83,59,44,.25)}
+.gh-index-grid strong{display:block;font-family:var(--serif);font-weight:500;font-size:1.05rem;color:var(--b-900)}
+.gh-index-grid small{color:var(--text-mute);font-size:.88rem}
+</style></head>
+<body><div class="gh-banner"><strong>Vorschau</strong> · Statische Ansicht der fertigen Website. Formulare, Karte und Verwaltung sind hier ohne Funktion – sie brauchen den Webserver mit PHP. <a href="../uebersicht.html">Alle Seiten</a></div>
+<a class="skip" href="#admin-main">Zum Inhalt springen</a>
+<div class="shell">
+
+  <aside class="side" id="adminSide">
+    <a class="side-brand" href="../admin/uebersicht.html">
+      <span class="mark">S</span>
+      <span>
+        <strong>Shubha Stumptner</strong>
+        <small>Verwaltung</small>
+      </span>
+    </a>
+
+    <nav aria-label="Verwaltung">
+              <p class="side-group">Überblick</p>
+        <ul>
+                      <li>
+              <a href="../admin/uebersicht.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg><span>Startseite des Panels</span>
+              </a>
+            </li>
+                  </ul>
+              <p class="side-group">Inhalte</p>
+        <ul>
+                      <li>
+              <a href="../admin/startseite.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3.5H7.5a2 2 0 00-2 2v13a2 2 0 002 2h9a2 2 0 002-2V8z"/><path d="M14 3.5V8h4.5M9 13h6M9 16.5h4"/></svg><span>Startseite</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/ueber-mich.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7-4.4-7-9.3A4 4 0 0112 8.3 4 4 0 0119 10.7c0 4.9-7 9.3-7 9.3z"/></svg><span>Über mich</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/begleitung.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 4C10 4 4 9 4 16c0 2 .7 3.4.7 3.4S8 12 17 9c0 0-6.5 3.3-9.8 10.6C11 21 20 19 20 4z"/></svg><span>Begleitung &amp; Themen</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/impulse.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 6.5c-3 1.5-4.5 4-4.5 7.5A3.5 3.5 0 108.5 10M20 6.5c-3 1.5-4.5 4-4.5 7.5A3.5 3.5 0 1019 10"/></svg><span>Impulse</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/fragen.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8v.5"/></svg><span>Häufige Fragen</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/kontakt.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Kontakt &amp; Karte</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/erkunden.html" class="is-active" aria-current="page">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg><span>Reiter zum Erkunden</span>
+              </a>
+            </li>
+                  </ul>
+              <p class="side-group">Fragebogen</p>
+        <ul>
+                      <li>
+              <a href="../admin/fragebogen.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3.5H7.5a2 2 0 00-2 2v13a2 2 0 002 2h9a2 2 0 002-2V8z"/><path d="M14 3.5V8h4.5M9 13h6M9 16.5h4"/></svg><span>Fragen bearbeiten</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/eingaenge.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.6 7l8.4 6 8.4-6"/></svg><span>Eingänge</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/links.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13.5a4 4 0 006 .5l2.5-2.5a4.2 4.2 0 00-6-6L11 7"/><path d="M14 10.5a4 4 0 00-6-.5L5.5 12.5a4.2 4.2 0 006 6L13 17"/></svg><span>Persönliche Links</span>
+              </a>
+            </li>
+                  </ul>
+              <p class="side-group">Einstellungen</p>
+        <ul>
+                      <li>
+              <a href="../admin/darstellung.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="2.6"/><path d="M12 9.4V5m0 14v-4.4M14.6 12H19M5 12h4.4M13.9 10.1l3.1-3.1M7 17l3.1-3.1M13.9 13.9l3.1 3.1M7 7l3.1 3.1"/></svg><span>Darstellung</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/recht.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/></svg><span>Recht &amp; Freigabe</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/versionen.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg><span>Frühere Textstände</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/email.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.6 7l8.4 6 8.4-6"/></svg><span>E-Mail-Versand</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/sicherheit.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/></svg><span>Sicherheit</span>
+              </a>
+            </li>
+                  </ul>
+          </nav>
+
+    <div class="side-foot">
+      <a href="../index.html" target="_blank" rel="noopener"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5"/></svg> Website ansehen</a>
+      <form method="post" action="../admin/uebersicht.html" class="logout-form" onsubmit="return false" data-preview="1"><input type="hidden" name="csrf_token" value="bd7a9439f5de2262eef83a3327695fe2c3b8f007840f42c17ad6dc2fede3a72f"><input type="hidden" name="_content_revision" value="98370d46c01cf1245fd0d4b0cf406348de588bc19d5cf1cba0da03428f0323d6"><button type="submit"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/></svg> Abmelden</button></form>
+      <p class="muted">Angemeldet als probe</p>
+    </div>
+  </aside>
+
+  <main class="main" id="admin-main">
+    <header class="main-head">
+      <button class="side-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="adminSide"><span></span></button>
+      <h1>Reiter zum Erkunden</h1>
+    </header>
+
+    
+<p class="hint">
+  Diese Übersicht steht auf der Startseite zwischen „Themen“ und „So beginnen wir“.
+  Besucherinnen und Besucher wählen einen Reiter und sehen dann die passende Tabelle.
+  Ohne JavaScript werden alle Reiter einfach untereinander angezeigt – es geht also nichts verloren.
+</p>
+
+<div class="hint">
+  <strong>Bitte auf die Formulierung achten:</strong> Die Zeilen sollen Orientierung geben,
+  aber weder eine Diagnose stellen noch ein bestimmtes Ergebnis zusichern.
+  Formulierungen wie „hilft gegen …“, „heilt …“ oder „garantiert …“ bitte vermeiden.
+</div>
+
+<form method="post" data-guard onsubmit="return false" data-preview="1">
+  <input type="hidden" name="csrf_token" value="bd7a9439f5de2262eef83a3327695fe2c3b8f007840f42c17ad6dc2fede3a72f"><input type="hidden" name="_content_revision" value="98370d46c01cf1245fd0d4b0cf406348de588bc19d5cf1cba0da03428f0323d6">
+  <div class="card">
+    <div class="card-head">
+      <h2>Abschnitt</h2>
+      <div class="field">
+      <label class="switch" for="f_on">
+        <input type="hidden" name="on" value="0">
+        <input type="checkbox" id="f_on" name="on" value="1" checked>
+        <span>Auf der Startseite anzeigen</span>
+      </label>
+          </div>    </div>
+    <div class="grid-2">
+      <div class="field">
+      <label for="f_tag">Kleine Zeile darüber</label>
+            <input type="text" id="f_tag" name="tag" value="Zum Erkunden"
+                                       maxlength="80">
+    </div>      <div class="field">
+      <label for="f_title">Überschrift</label>
+      <p class="help">Kursiv: &lt;em&gt;…&lt;/em&gt;</p>      <input type="text" id="f_title" name="title" value="Wo möchtest du &lt;em&gt;hinschauen&lt;/em&gt;?"
+                                       maxlength="200">
+    </div>    </div>
+    <div class="field">
+      <label for="f_intro">Einleitung</label>
+            <textarea id="f_intro" name="intro" rows="3"
+                maxlength="900">Drei Blickwinkel auf dieselbe Arbeit. Wähle den Reiter, der dir gerade am nächsten ist, und finde das Thema, das dich anspricht. Du kannst es direkt für deine Anfrage übernehmen.</textarea>
+    </div>    <div class="field">
+      <label for="f_note">Hinweis unter der Tabelle</label>
+      <p class="help">Empfehlung: den Hinweis zur Orientierung stehen lassen.</p>      <textarea id="f_note" name="note" rows="2"
+                maxlength="900">Diese Übersicht dient der Orientierung. Sie ist keine Diagnose, kein Behandlungsangebot und sagt kein bestimmtes Ergebnis zu. Bei körperlichen Beschwerden, Schmerzen oder anhaltendem Leidensdruck ist eine ärztliche oder psychotherapeutische Abklärung der richtige erste Weg.</textarea>
+    </div>  </div>
+
+  <div class="card">
+    <h2>Spaltenüberschriften</h2>
+    <p class="card-intro">Gelten für alle Reiter gemeinsam.</p>
+    <div class="grid-3">
+      <div class="field">
+      <label for="f_col1">Spalte 1</label>
+            <input type="text" id="f_col1" name="col1" value="Thema"
+                                       maxlength="60">
+    </div>      <div class="field">
+      <label for="f_col2">Spalte 2</label>
+            <input type="text" id="f_col2" name="col2" value="Was oft dahintersteht"
+                                       maxlength="60">
+    </div>      <div class="field">
+      <label for="f_col3">Spalte 3</label>
+            <input type="text" id="f_col3" name="col3" value="Ein möglicher erster Schritt"
+                                       maxlength="60">
+    </div>    </div>
+    <div class="field">
+      <label for="f_select_label">Beschriftung der Auswahl-Schaltfläche</label>
+      <p class="help">Damit übernehmen Besucherinnen und Besucher ein Thema direkt in das Kontaktformular.</p>      <input type="text" id="f_select_label" name="select_label" value="Thema übernehmen"
+                                       maxlength="60">
+    </div>  </div>
+
+      <div class="card">
+      <div class="card-head">
+        <h2>Reiter 1: Für Frauen</h2>
+        <label class="switch">
+          <input type="checkbox" name="tab[0][delete]" value="1"
+                 data-confirm="Diesen Reiter beim Speichern entfernen?">
+          <span>beim Speichern entfernen</span>
+        </label>
+      </div>
+      <div class="grid-2">
+        <div class="field">
+          <label for="tab_0_label">Beschriftung</label>
+          <input type="text" id="tab_0_label" name="tab[0][label]"
+                 value="Für Frauen" maxlength="60">
+        </div>
+        <div class="field">
+          <label for="tab_0_id">Kennung</label>
+          <p class="help">Nur Kleinbuchstaben und Bindestriche. Wird für die Verknüpfung im Browser gebraucht.</p>
+          <input type="text" id="tab_0_id" name="tab[0][id]"
+                 value="frauen" maxlength="40">
+        </div>
+      </div>
+      <div class="field">
+        <label for="tab_0_intro">Einleitung dieses Reiters</label>
+        <textarea id="tab_0_intro" name="tab[0][intro]" rows="2" maxlength="900">Für Frauen, die sich selbst besser verstehen möchten – im eigenen Körper, im eigenen Begehren und in dem, was sie in Beziehungen tragen.</textarea>
+      </div>
+
+      <h3>Zeilen der Tabelle</h3>
+      <div class="repeater" data-name="rows_0">
+      <div class="rep-rows">
+        <div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_0_0_c1">Thema</label>
+                          <input type="text" id="r_rows_0_0_c1" name="rows_0[0][c1]" value="Wenn die Lust leiser wird" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_0_c2">Spalte 2</label>
+                          <textarea id="r_rows_0_0_c2" name="rows_0[0][c2]" rows="2" maxlength="30000">Nachlassendes Begehren ist eines der häufigsten Themen überhaupt. Dahinter stecken selten „falsche“ Gefühle, sondern meist Erschöpfung, Dauerbelastung, unausgesprochener Ärger oder das Gefühl, ständig verfügbar sein zu müssen.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_0_c3">Spalte 3</label>
+                          <textarea id="r_rows_0_0_c3" name="rows_0[0][c3]" rows="2" maxlength="30000">Herausfinden, unter welchen Bedingungen Lust bei dir überhaupt entsteht – statt zu fragen, warum sie fehlt.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_0_1_c1">Thema</label>
+                          <input type="text" id="r_rows_0_1_c1" name="rows_0[1][c1]" value="Den eigenen Körper wieder mögen" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_1_c2">Spalte 2</label>
+                          <textarea id="r_rows_0_1_c2" name="rows_0[1][c2]" rows="2" maxlength="30000">Viele Frauen betrachten ihren Körper vor allem prüfend. Wer sich beim Sex selbst beobachtet und bewertet, ist selten wirklich anwesend – und genau das nimmt dem Erleben die Tiefe.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_1_c3">Spalte 3</label>
+                          <textarea id="r_rows_0_1_c3" name="rows_0[1][c3]" rows="2" maxlength="30000">Von der Selbstbeobachtung zurück ins Spüren finden, in kleinen und alltagstauglichen Schritten.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_0_2_c1">Thema</label>
+                          <input type="text" id="r_rows_0_2_c1" name="rows_0[2][c1]" value="Ja sagen, obwohl es sich nach Nein anfühlt" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_2_c2">Spalte 2</label>
+                          <textarea id="r_rows_0_2_c2" name="rows_0[2][c2]" rows="2" maxlength="30000">Aus Rücksicht, Gewohnheit oder Angst vor Streit wird zugestimmt, wo eigentlich keine Zustimmung da ist. Über die Zeit koppelt sich Nähe dann von Freude ab.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_2_c3">Spalte 3</label>
+                          <textarea id="r_rows_0_2_c3" name="rows_0[2][c3]" rows="2" maxlength="30000">Die eigenen Signale wieder lesen lernen und eine Sprache dafür finden, die keine Beziehung sprengt.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_0_3_c1">Thema</label>
+                          <input type="text" id="r_rows_0_3_c1" name="rows_0[3][c1]" value="Immer die Starke sein" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_3_c2">Spalte 2</label>
+                          <textarea id="r_rows_0_3_c2" name="rows_0[3][c2]" rows="2" maxlength="30000">Wer alles trägt, plant und zusammenhält, kommt schwer ins Loslassen. Verantwortung und Hingabe brauchen unterschiedliche innere Zustände – beides gleichzeitig ist kaum möglich.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_3_c3">Spalte 3</label>
+                          <textarea id="r_rows_0_3_c3" name="rows_0[3][c3]" rows="2" maxlength="30000">Anschauen, wo Abgeben möglich wäre – und was dem bei dir konkret im Weg steht.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_0_4_c1">Thema</label>
+                          <input type="text" id="r_rows_0_4_c1" name="rows_0[4][c1]" value="Wenn der Körper Grenzen setzt" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_4_c2">Spalte 2</label>
+                          <textarea id="r_rows_0_4_c2" name="rows_0[4][c2]" rows="2" maxlength="30000">Anspannung, Schmerzen oder Taubheit sind ernst zu nehmende Signale. Sie gehören zuerst ärztlich abgeklärt. Bleibt danach etwas offen, geht es oft um Sicherheit, Tempo und Druck.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_4_c3">Spalte 3</label>
+                          <textarea id="r_rows_0_4_c3" name="rows_0[4][c3]" rows="2" maxlength="30000">Nach ärztlicher Abklärung gemeinsam schauen, was Sicherheit im Erleben schaffen könnte.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_0_5_c1">Thema</label>
+                          <input type="text" id="r_rows_0_5_c1" name="rows_0[5][c1]" value="Veränderungen im Lebenslauf" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_5_c2">Spalte 2</label>
+                          <textarea id="r_rows_0_5_c2" name="rows_0[5][c2]" rows="2" maxlength="30000">Nach einer Geburt, in den Wechseljahren oder nach einer Erkrankung verändert sich das Erleben. Das ist normal – belastend wird es meist erst dadurch, dass niemand darüber spricht.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_5_c3">Spalte 3</label>
+                          <textarea id="r_rows_0_5_c3" name="rows_0[5][c3]" rows="2" maxlength="30000">Die Veränderung benennen und herausfinden, was jetzt stimmig ist statt was früher einmal war.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_0_6_c1">Thema</label>
+                          <input type="text" id="r_rows_0_6_c1" name="rows_0[6][c1]" value="Wünsche aussprechen können" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_6_c2">Spalte 2</label>
+                          <textarea id="r_rows_0_6_c2" name="rows_0[6][c2]" rows="2" maxlength="30000">Viele Frauen wissen genauer, was sie nicht möchten, als was sie sich wünschen. Ohne eigene Worte bleibt das Wünschen im Kopf – und die andere Seite rät.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_6_c3">Spalte 3</label>
+                          <textarea id="r_rows_0_6_c3" name="rows_0[6][c3]" rows="2" maxlength="30000">Vom Vermeiden zum Benennen: erst für dich, dann laut, dann zu zweit.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div>      </div>
+      <template class="rep-template"><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_0_I_c1">Thema</label>
+                          <input type="text" id="r_rows_0_I_c1" name="rows_0[__I__][c1]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_I_c2">Spalte 2</label>
+                          <textarea id="r_rows_0_I_c2" name="rows_0[__I__][c2]" rows="2" maxlength="30000"></textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_0_I_c3">Spalte 3</label>
+                          <textarea id="r_rows_0_I_c3" name="rows_0[__I__][c3]" rows="2" maxlength="30000"></textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div></template>
+      <div class="rep-actions">
+        <button class="btn btn-ghost btn-sm rep-add" type="button"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg> Zeile hinzufügen</button>
+        <noscript><button class="btn btn-ghost btn-sm" type="submit" name="add_row" value="rows_0">Leeren Eintrag anhängen</button></noscript>
+      </div>
+    </div>    </div>
+      <div class="card">
+      <div class="card-head">
+        <h2>Reiter 2: Für Männer</h2>
+        <label class="switch">
+          <input type="checkbox" name="tab[1][delete]" value="1"
+                 data-confirm="Diesen Reiter beim Speichern entfernen?">
+          <span>beim Speichern entfernen</span>
+        </label>
+      </div>
+      <div class="grid-2">
+        <div class="field">
+          <label for="tab_1_label">Beschriftung</label>
+          <input type="text" id="tab_1_label" name="tab[1][label]"
+                 value="Für Männer" maxlength="60">
+        </div>
+        <div class="field">
+          <label for="tab_1_id">Kennung</label>
+          <p class="help">Nur Kleinbuchstaben und Bindestriche. Wird für die Verknüpfung im Browser gebraucht.</p>
+          <input type="text" id="tab_1_id" name="tab[1][id]"
+                 value="maenner" maxlength="40">
+        </div>
+      </div>
+      <div class="field">
+        <label for="tab_1_intro">Einleitung dieses Reiters</label>
+        <textarea id="tab_1_intro" name="tab[1][intro]" rows="2" maxlength="900">Für Männer, die mehr wollen als Ratschläge – die verstehen möchten, was zwischen ihnen und anderen wirklich passiert.</textarea>
+      </div>
+
+      <h3>Zeilen der Tabelle</h3>
+      <div class="repeater" data-name="rows_1">
+      <div class="rep-rows">
+        <div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_1_0_c1">Thema</label>
+                          <input type="text" id="r_rows_1_0_c1" name="rows_1[0][c1]" value="Genuss statt Leistung" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_0_c2">Spalte 2</label>
+                          <textarea id="r_rows_1_0_c2" name="rows_1[0][c2]" rows="2" maxlength="30000">Sexualität wird oft wie eine Aufgabe erlebt, die gelingen muss. Sobald Bewertung mitläuft, wird aus Begegnung eine Prüfung – und Anspannung ist selten ein guter Ratgeber.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_0_c3">Spalte 3</label>
+                          <textarea id="r_rows_1_0_c3" name="rows_1[0][c3]" rows="2" maxlength="30000">Den Blick vom Ergebnis zurück auf das Erleben verschieben und Druck herausnehmen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_1_1_c1">Thema</label>
+                          <input type="text" id="r_rows_1_1_c1" name="rows_1[1][c1]" value="Wenn der Körper nicht mitmacht" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_1_c2">Spalte 2</label>
+                          <textarea id="r_rows_1_1_c2" name="rows_1[1][c2]" rows="2" maxlength="30000">Schwierigkeiten mit Erregung oder Zeitpunkt sind verbreitet und meist keine Charakterfrage. Körperliche und medikamentöse Ursachen gehören ärztlich abgeklärt; darüber hinaus spielen Stress, Angst vor Versagen und Erwartungen eine große Rolle.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_1_c3">Spalte 3</label>
+                          <textarea id="r_rows_1_1_c3" name="rows_1[1][c3]" rows="2" maxlength="30000">Ärztlich abklären lassen und parallel den Kreislauf aus Anspannung und Erwartung anschauen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_1_2_c1">Thema</label>
+                          <input type="text" id="r_rows_1_2_c1" name="rows_1[2][c1]" value="Präsenz statt Kopfkino" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_2_c2">Spalte 2</label>
+                          <textarea id="r_rows_1_2_c2" name="rows_1[2][c2]" rows="2" maxlength="30000">Wer im Kopf schon beim nächsten Schritt ist, verpasst den gegenwärtigen. Präsenz ist die vermutlich am meisten unterschätzte Qualität – und sie lässt sich üben.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_2_c3">Spalte 3</label>
+                          <textarea id="r_rows_1_2_c3" name="rows_1[2][c3]" rows="2" maxlength="30000">Bemerken, wann du aussteigst – und was dich zuverlässig zurückholt.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_1_3_c1">Thema</label>
+                          <input type="text" id="r_rows_1_3_c1" name="rows_1[3][c1]" value="Klarheit ohne Härte" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_3_c2">Spalte 2</label>
+                          <textarea id="r_rows_1_3_c2" name="rows_1[3][c2]" rows="2" maxlength="30000">Entscheiden können, ohne zu übergehen. Viele Männer schwanken zwischen Zurückhaltung und Durchsetzen und finden die Mitte nicht: eine Richtung anbieten und trotzdem offen bleiben.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_3_c3">Spalte 3</label>
+                          <textarea id="r_rows_1_3_c3" name="rows_1[3][c3]" rows="2" maxlength="30000">Üben, eine Richtung zu benennen und dabei ansprechbar zu bleiben.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_1_4_c1">Thema</label>
+                          <input type="text" id="r_rows_1_4_c1" name="rows_1[4][c1]" value="Über Sex sprechen lernen" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_4_c2">Spalte 2</label>
+                          <textarea id="r_rows_1_4_c2" name="rows_1[4][c2]" rows="2" maxlength="30000">Viele haben nie gelernt, über Wünsche zu sprechen, ohne zu fordern oder sich zu rechtfertigen. Ohne Sprache bleibt vieles Vermutung – und Vermutungen führen zu Missverständnissen.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_4_c3">Spalte 3</label>
+                          <textarea id="r_rows_1_4_c3" name="rows_1[4][c3]" rows="2" maxlength="30000">Einen Satz finden, der ehrlich ist und trotzdem nichts kaputt macht.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_1_5_c1">Thema</label>
+                          <input type="text" id="r_rows_1_5_c1" name="rows_1[5][c1]" value="Nähe zulassen" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_5_c2">Spalte 2</label>
+                          <textarea id="r_rows_1_5_c2" name="rows_1[5][c2]" rows="2" maxlength="30000">Wo Verletzlichkeit lange keinen Platz hatte, fühlt sich Nähe schnell bedrohlich an. Der Rückzug wirkt dann wie Desinteresse, obwohl das Gegenteil gemeint ist.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_5_c3">Spalte 3</label>
+                          <textarea id="r_rows_1_5_c3" name="rows_1[5][c3]" rows="2" maxlength="30000">Schritt für Schritt in Worte fassen, was da ist – ohne gleich alles öffnen zu müssen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_1_6_c1">Thema</label>
+                          <input type="text" id="r_rows_1_6_c1" name="rows_1[6][c1]" value="Verstehen, was sie erlebt" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_6_c2">Spalte 2</label>
+                          <textarea id="r_rows_1_6_c2" name="rows_1[6][c2]" rows="2" maxlength="30000">Wissen über weibliches Erleben, Erregung und Tempo fehlt häufiger, als es zugegeben wird. Fehlendes Wissen erzeugt Unsicherheit – und Unsicherheit erzeugt Druck.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_6_c3">Spalte 3</label>
+                          <textarea id="r_rows_1_6_c3" name="rows_1[6][c3]" rows="2" maxlength="30000">Sachlich nachfragen dürfen, ohne dass es peinlich wird.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div>      </div>
+      <template class="rep-template"><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_1_I_c1">Thema</label>
+                          <input type="text" id="r_rows_1_I_c1" name="rows_1[__I__][c1]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_I_c2">Spalte 2</label>
+                          <textarea id="r_rows_1_I_c2" name="rows_1[__I__][c2]" rows="2" maxlength="30000"></textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_1_I_c3">Spalte 3</label>
+                          <textarea id="r_rows_1_I_c3" name="rows_1[__I__][c3]" rows="2" maxlength="30000"></textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div></template>
+      <div class="rep-actions">
+        <button class="btn btn-ghost btn-sm rep-add" type="button"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg> Zeile hinzufügen</button>
+        <noscript><button class="btn btn-ghost btn-sm" type="submit" name="add_row" value="rows_1">Leeren Eintrag anhängen</button></noscript>
+      </div>
+    </div>    </div>
+      <div class="card">
+      <div class="card-head">
+        <h2>Reiter 3: Für Paare</h2>
+        <label class="switch">
+          <input type="checkbox" name="tab[2][delete]" value="1"
+                 data-confirm="Diesen Reiter beim Speichern entfernen?">
+          <span>beim Speichern entfernen</span>
+        </label>
+      </div>
+      <div class="grid-2">
+        <div class="field">
+          <label for="tab_2_label">Beschriftung</label>
+          <input type="text" id="tab_2_label" name="tab[2][label]"
+                 value="Für Paare" maxlength="60">
+        </div>
+        <div class="field">
+          <label for="tab_2_id">Kennung</label>
+          <p class="help">Nur Kleinbuchstaben und Bindestriche. Wird für die Verknüpfung im Browser gebraucht.</p>
+          <input type="text" id="tab_2_id" name="tab[2][id]"
+                 value="paare" maxlength="40">
+        </div>
+      </div>
+      <div class="field">
+        <label for="tab_2_intro">Einleitung dieses Reiters</label>
+        <textarea id="tab_2_intro" name="tab[2][intro]" rows="2" maxlength="900">Für zwei Menschen, die einander noch mögen – und merken, dass etwas zwischen ihnen leiser geworden ist.</textarea>
+      </div>
+
+      <h3>Zeilen der Tabelle</h3>
+      <div class="repeater" data-name="rows_2">
+      <div class="rep-rows">
+        <div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_2_0_c1">Thema</label>
+                          <input type="text" id="r_rows_2_0_c1" name="rows_2[0][c1]" value="Unterschiedliche Bedürfnisse" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_0_c2">Spalte 2</label>
+                          <textarea id="r_rows_2_0_c2" name="rows_2[0][c2]" rows="2" maxlength="30000">Der häufigste Anlass überhaupt: Eine Seite möchte mehr, die andere weniger. Aus dem Unterschied wird schnell ein Vorwurf – und aus dem Vorwurf ein Kreislauf, der beide Seiten unglücklich macht.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_0_c3">Spalte 3</label>
+                          <textarea id="r_rows_2_0_c3" name="rows_2[0][c3]" rows="2" maxlength="30000">Beide Bedürfnisse hörbar machen, ohne dass eines gewinnen muss.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_2_1_c1">Thema</label>
+                          <input type="text" id="r_rows_2_1_c1" name="rows_2[1][c1]" value="Vom Paar zum Organisationsteam" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_1_c2">Spalte 2</label>
+                          <textarea id="r_rows_2_1_c2" name="rows_2[1][c2]" rows="2" maxlength="30000">Arbeit, Kinder und Verpflichtungen machen aus zwei Liebenden zwei Mitorganisatoren. Die Liebe bleibt oft – Neugier, Spiel und Spannung gehen still verloren.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_1_c3">Spalte 3</label>
+                          <textarea id="r_rows_2_1_c3" name="rows_2[1][c3]" rows="2" maxlength="30000">Anschauen, wann ihr euch zuletzt als Paar begegnet seid – und was das möglich gemacht hat.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_2_2_c1">Thema</label>
+                          <input type="text" id="r_rows_2_2_c1" name="rows_2[2][c1]" value="Sicherheit und Spannung" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_2_c2">Spalte 2</label>
+                          <textarea id="r_rows_2_2_c2" name="rows_2[2][c2]" rows="2" maxlength="30000">Erotik braucht beides: Vertrautheit, um sich zu öffnen, und Unterschiedlichkeit, um überhaupt etwas zu spüren. Zu viel Verschmelzung nimmt die Spannung, zu wenig Sicherheit die Offenheit.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_2_c3">Spalte 3</label>
+                          <textarea id="r_rows_2_2_c3" name="rows_2[2][c3]" rows="2" maxlength="30000">Herausfinden, wovon bei euch gerade zu viel und wovon zu wenig da ist.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_2_3_c1">Thema</label>
+                          <input type="text" id="r_rows_2_3_c1" name="rows_2[3][c1]" value="Über Sex reden ohne Streit" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_3_c2">Spalte 2</label>
+                          <textarea id="r_rows_2_3_c2" name="rows_2[3][c2]" rows="2" maxlength="30000">Gespräche darüber enden oft in Kränkung oder finden gar nicht statt. Meist fehlt nicht der gute Wille, sondern ein Rahmen, in dem sich beide nicht verteidigen müssen.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_3_c3">Spalte 3</label>
+                          <textarea id="r_rows_2_3_c3" name="rows_2[3][c3]" rows="2" maxlength="30000">Einen Rahmen vereinbaren, in dem beide offen bleiben können.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_2_4_c1">Thema</label>
+                          <input type="text" id="r_rows_2_4_c1" name="rows_2[4][c1]" value="Nach einer Verletzung" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_4_c2">Spalte 2</label>
+                          <textarea id="r_rows_2_4_c2" name="rows_2[4][c2]" rows="2" maxlength="30000">Ein Vertrauensbruch, eine Kränkung oder ein nie ausgesprochener Satz kann jahrelang zwischen zwei Menschen stehen und jede Annäherung überschatten.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_4_c3">Spalte 3</label>
+                          <textarea id="r_rows_2_4_c3" name="rows_2[4][c3]" rows="2" maxlength="30000">Behutsam benennen, was war – ohne alte Schleifen erneut zu drehen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_2_5_c1">Thema</label>
+                          <input type="text" id="r_rows_2_5_c1" name="rows_2[5][c1]" value="Wenn Kinder alles verändern" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_5_c2">Spalte 2</label>
+                          <textarea id="r_rows_2_5_c2" name="rows_2[5][c2]" rows="2" maxlength="30000">Nach der Geburt verschieben sich Rollen, Körper, Schlaf und Prioritäten. Viele Paare warten darauf, dass es „wieder wird wie früher“ – und übersehen, dass etwas Neues entstehen darf.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_5_c3">Spalte 3</label>
+                          <textarea id="r_rows_2_5_c3" name="rows_2[5][c3]" rows="2" maxlength="30000">Die neue Lebensphase anerkennen und darin einen eigenen Weg finden.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_2_6_c1">Thema</label>
+                          <input type="text" id="r_rows_2_6_c1" name="rows_2[6][c1]" value="Neugier zurückholen" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_6_c2">Spalte 2</label>
+                          <textarea id="r_rows_2_6_c2" name="rows_2[6][c2]" rows="2" maxlength="30000">Wer meint, den anderen vollständig zu kennen, hört auf hinzuschauen. Genau dort verschwindet Erotik – nicht durch Streit, sondern durch Selbstverständlichkeit.</textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_6_c3">Spalte 3</label>
+                          <textarea id="r_rows_2_6_c3" name="rows_2[6][c3]" rows="2" maxlength="30000">Ausprobieren, was Aufmerksamkeit bei euch wieder weckt.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div>      </div>
+      <template class="rep-template"><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_rows_2_I_c1">Thema</label>
+                          <input type="text" id="r_rows_2_I_c1" name="rows_2[__I__][c1]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_I_c2">Spalte 2</label>
+                          <textarea id="r_rows_2_I_c2" name="rows_2[__I__][c2]" rows="2" maxlength="30000"></textarea>
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_rows_2_I_c3">Spalte 3</label>
+                          <textarea id="r_rows_2_I_c3" name="rows_2[__I__][c3]" rows="2" maxlength="30000"></textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div></template>
+      <div class="rep-actions">
+        <button class="btn btn-ghost btn-sm rep-add" type="button"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg> Zeile hinzufügen</button>
+        <noscript><button class="btn btn-ghost btn-sm" type="submit" name="add_row" value="rows_2">Leeren Eintrag anhängen</button></noscript>
+      </div>
+    </div>    </div>
+  
+  <div class="sticky-save">
+    <button class="btn btn-primary" type="submit">Änderungen speichern</button>
+    <button class="btn btn-ghost" type="submit" name="add_tab" value="1">Reiter hinzufügen</button>
+    <a class="btn btn-ghost" href="../index.html#erkunden" target="_blank" rel="noopener">Auf der Website ansehen</a>
+  </div>
+</form>
+
+    <footer class="main-foot">
+      <span>Änderungen wirken sofort auf der Website.</span>
+      <span>Freitag, 21. August 2026, 09:13 Uhr</span>
+    </footer>
+  </main>
+</div>
+<script src="../assets/admin.js?v=3" defer></script>
+</body>
+</html>

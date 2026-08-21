@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Begleitung &amp; Themen · Verwaltung</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/admin.css?v=3">
+<style>
+/* nur in der Vorschau */
+.gh-banner{background:#3E2C21;color:#F2E5D7;padding:.7rem 1.2rem;font:14px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
+.gh-banner strong{color:#fff}
+.gh-banner a{color:#DCC3AA;margin-left:.4rem}
+.gh-index-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));margin-top:1.2rem}
+.gh-index-grid a{display:block;padding:1rem 1.2rem;background:#fff;border:1px solid rgba(83,59,44,.10);border-radius:16px;text-decoration:none;box-shadow:0 1px 2px rgba(83,59,44,.05),0 3px 10px rgba(83,59,44,.05);transition:transform .18s,border-color .18s}
+.gh-index-grid a:hover{transform:translateY(-2px);border-color:rgba(83,59,44,.25)}
+.gh-index-grid strong{display:block;font-family:var(--serif);font-weight:500;font-size:1.05rem;color:var(--b-900)}
+.gh-index-grid small{color:var(--text-mute);font-size:.88rem}
+</style></head>
+<body><div class="gh-banner"><strong>Vorschau</strong> · Statische Ansicht der fertigen Website. Formulare, Karte und Verwaltung sind hier ohne Funktion – sie brauchen den Webserver mit PHP. <a href="../uebersicht.html">Alle Seiten</a></div>
+<a class="skip" href="#admin-main">Zum Inhalt springen</a>
+<div class="shell">
+
+  <aside class="side" id="adminSide">
+    <a class="side-brand" href="../admin/uebersicht.html">
+      <span class="mark">S</span>
+      <span>
+        <strong>Shubha Stumptner</strong>
+        <small>Verwaltung</small>
+      </span>
+    </a>
+
+    <nav aria-label="Verwaltung">
+              <p class="side-group">Überblick</p>
+        <ul>
+                      <li>
+              <a href="../admin/uebersicht.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg><span>Startseite des Panels</span>
+              </a>
+            </li>
+                  </ul>
+              <p class="side-group">Inhalte</p>
+        <ul>
+                      <li>
+              <a href="../admin/startseite.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3.5H7.5a2 2 0 00-2 2v13a2 2 0 002 2h9a2 2 0 002-2V8z"/><path d="M14 3.5V8h4.5M9 13h6M9 16.5h4"/></svg><span>Startseite</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/ueber-mich.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7-4.4-7-9.3A4 4 0 0112 8.3 4 4 0 0119 10.7c0 4.9-7 9.3-7 9.3z"/></svg><span>Über mich</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/begleitung.html" class="is-active" aria-current="page">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 4C10 4 4 9 4 16c0 2 .7 3.4.7 3.4S8 12 17 9c0 0-6.5 3.3-9.8 10.6C11 21 20 19 20 4z"/></svg><span>Begleitung &amp; Themen</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/impulse.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 6.5c-3 1.5-4.5 4-4.5 7.5A3.5 3.5 0 108.5 10M20 6.5c-3 1.5-4.5 4-4.5 7.5A3.5 3.5 0 1019 10"/></svg><span>Impulse</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/fragen.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8v.5"/></svg><span>Häufige Fragen</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/kontakt.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Kontakt &amp; Karte</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/erkunden.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg><span>Reiter zum Erkunden</span>
+              </a>
+            </li>
+                  </ul>
+              <p class="side-group">Fragebogen</p>
+        <ul>
+                      <li>
+              <a href="../admin/fragebogen.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3.5H7.5a2 2 0 00-2 2v13a2 2 0 002 2h9a2 2 0 002-2V8z"/><path d="M14 3.5V8h4.5M9 13h6M9 16.5h4"/></svg><span>Fragen bearbeiten</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/eingaenge.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.6 7l8.4 6 8.4-6"/></svg><span>Eingänge</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/links.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13.5a4 4 0 006 .5l2.5-2.5a4.2 4.2 0 00-6-6L11 7"/><path d="M14 10.5a4 4 0 00-6-.5L5.5 12.5a4.2 4.2 0 006 6L13 17"/></svg><span>Persönliche Links</span>
+              </a>
+            </li>
+                  </ul>
+              <p class="side-group">Einstellungen</p>
+        <ul>
+                      <li>
+              <a href="../admin/darstellung.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="2.6"/><path d="M12 9.4V5m0 14v-4.4M14.6 12H19M5 12h4.4M13.9 10.1l3.1-3.1M7 17l3.1-3.1M13.9 13.9l3.1 3.1M7 7l3.1 3.1"/></svg><span>Darstellung</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/recht.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/></svg><span>Recht &amp; Freigabe</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/versionen.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg><span>Frühere Textstände</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/email.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.6 7l8.4 6 8.4-6"/></svg><span>E-Mail-Versand</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/sicherheit.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/></svg><span>Sicherheit</span>
+              </a>
+            </li>
+                  </ul>
+          </nav>
+
+    <div class="side-foot">
+      <a href="../index.html" target="_blank" rel="noopener"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5"/></svg> Website ansehen</a>
+      <form method="post" action="../admin/uebersicht.html" class="logout-form" onsubmit="return false" data-preview="1"><input type="hidden" name="csrf_token" value="363e077087fa27ab8546add9bc15458cb086380088facc8ab69c49d4cf5fda0f"><input type="hidden" name="_content_revision" value="98370d46c01cf1245fd0d4b0cf406348de588bc19d5cf1cba0da03428f0323d6"><button type="submit"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/></svg> Abmelden</button></form>
+      <p class="muted">Angemeldet als probe</p>
+    </div>
+  </aside>
+
+  <main class="main" id="admin-main">
+    <header class="main-head">
+      <button class="side-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="adminSide"><span></span></button>
+      <h1>Begleitung &amp; Themen</h1>
+    </header>
+
+    
+<form method="post" data-guard onsubmit="return false" data-preview="1">
+  <input type="hidden" name="csrf_token" value="363e077087fa27ab8546add9bc15458cb086380088facc8ab69c49d4cf5fda0f"><input type="hidden" name="_content_revision" value="98370d46c01cf1245fd0d4b0cf406348de588bc19d5cf1cba0da03428f0323d6">
+  <div class="card">
+    <h2>Angebote</h2>
+    <div class="grid-2">
+      <div class="field">
+      <label for="f_s_tag">Kleine Zeile darüber</label>
+            <input type="text" id="f_s_tag" name="s_tag" value="Mögliche Formate"
+                                       maxlength="80">
+    </div>      <div class="field">
+      <label for="f_s_title">Überschrift</label>
+            <input type="text" id="f_s_title" name="s_title" value="Wie eine &lt;em&gt;Begleitung&lt;/em&gt; aussehen kann"
+                                       maxlength="200">
+    </div>    </div>
+    <div class="field">
+      <label for="f_s_intro">Einleitung</label>
+            <textarea id="f_s_intro" name="s_intro" rows="2"
+                maxlength="800">Diese Website ermöglicht ausschließlich eine unverbindliche Anfrage. Leistung, Dauer, Honorar und rechtlicher Rahmen werden erst danach ausdrücklich vereinbart.</textarea>
+    </div>
+    <div class="hint">
+      <strong>Zum Honorar:</strong> Zurzeit steht überall „auf Anfrage“. Wenn konkrete Beträge angezeigt werden
+      sollen, einfach in die Spalte <em>Honorar</em> eintragen, zum Beispiel <code>€ 110</code>.
+      Preisangaben gegenüber Verbraucherinnen und Verbrauchern müssen Endpreise sein –
+      bei Kleinunternehmerregelung also ohne Umsatzsteuerausweis.
+    </div>
+
+    <div class="repeater" data-name="services">
+      <div class="rep-rows">
+        <div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_0_icon">Symbol</label>
+                          <select id="r_services_0_icon" name="services[0][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf" selected>leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_0_title">Angebot</label>
+                          <input type="text" id="r_services_0_title" name="services[0][title]" value="Erster Kontakt" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_0_duration">Dauer</label>
+                          <input type="text" id="r_services_0_duration" name="services[0][duration]" value="kurz und unverbindlich" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_0_price">Honorar</label>
+                          <input type="text" id="r_services_0_price" name="services[0][price]" value="keine Buchung" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_services_0_text">Beschreibung</label>
+                          <textarea id="r_services_0_text" name="services[0][text]" rows="2" maxlength="30000">Wir klären, worum es grundsätzlich geht und ob mein Angebot zu deinem Anliegen passen könnte.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_1_icon">Symbol</label>
+                          <select id="r_services_1_icon" name="services[1][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart" selected>heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_1_title">Angebot</label>
+                          <input type="text" id="r_services_1_title" name="services[1][title]" value="Einzelgespräch" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_1_duration">Dauer</label>
+                          <input type="text" id="r_services_1_duration" name="services[1][duration]" value="nach Vereinbarung" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_1_price">Honorar</label>
+                          <input type="text" id="r_services_1_price" name="services[1][price]" value="vorab transparent" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_services_1_text">Beschreibung</label>
+                          <textarea id="r_services_1_text" name="services[1][text]" rows="2" maxlength="30000">Ein persönlicher Rahmen für Fragen zu Selbstwahrnehmung, Nähe, Grenzen, Beziehung und Sexualität.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_2_icon">Symbol</label>
+                          <select id="r_services_2_icon" name="services[2][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link" selected>link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_2_title">Angebot</label>
+                          <input type="text" id="r_services_2_title" name="services[2][title]" value="Paargespräch" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_2_duration">Dauer</label>
+                          <input type="text" id="r_services_2_duration" name="services[2][duration]" value="nach Vereinbarung" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_2_price">Honorar</label>
+                          <input type="text" id="r_services_2_price" name="services[2][price]" value="vorab transparent" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_services_2_text">Beschreibung</label>
+                          <textarea id="r_services_2_text" name="services[2][text]" rows="2" maxlength="30000">Ein gemeinsamer Raum, in dem beide Perspektiven, Bedürfnisse und Grenzen gleichwertig Platz haben.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div>      </div>
+      <template class="rep-template"><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_I_icon">Symbol</label>
+                          <select id="r_services_I_icon" name="services[__I__][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_I_title">Angebot</label>
+                          <input type="text" id="r_services_I_title" name="services[__I__][title]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_I_duration">Dauer</label>
+                          <input type="text" id="r_services_I_duration" name="services[__I__][duration]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_services_I_price">Honorar</label>
+                          <input type="text" id="r_services_I_price" name="services[__I__][price]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_services_I_text">Beschreibung</label>
+                          <textarea id="r_services_I_text" name="services[__I__][text]" rows="2" maxlength="30000"></textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div></template>
+      <div class="rep-actions">
+        <button class="btn btn-ghost btn-sm rep-add" type="button"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg> Angebot hinzufügen</button>
+        <noscript><button class="btn btn-ghost btn-sm" type="submit" name="add_row" value="services">Leeren Eintrag anhängen</button></noscript>
+      </div>
+    </div>
+    <div class="field">
+      <label for="f_s_price_note">Hinweiskasten unter den Angeboten</label>
+      <p class="help">Leer lassen, um den Kasten auszublenden.</p>      <textarea id="f_s_price_note" name="s_price_note" rows="3"
+                maxlength="800">Vor einer verbindlichen Vereinbarung erhältst du alle wesentlichen Informationen einschließlich Dauer, Honorar, Leistungsumfang und Bedingungen in klarer Form.</textarea>
+    </div>  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h2>Themen</h2>
+      <div class="field">
+      <label class="switch" for="f_t_on">
+        <input type="hidden" name="t_on" value="0">
+        <input type="checkbox" id="f_t_on" name="t_on" value="1" checked>
+        <span>Abschnitt anzeigen</span>
+      </label>
+          </div>    </div>
+    <div class="grid-2">
+      <div class="field">
+      <label for="f_t_tag">Kleine Zeile darüber</label>
+            <input type="text" id="f_t_tag" name="t_tag" value="Themen"
+                                       maxlength="80">
+    </div>      <div class="field">
+      <label for="f_t_title">Überschrift</label>
+            <input type="text" id="f_t_title" name="t_title" value="Worüber wir &lt;em&gt;sprechen&lt;/em&gt; können"
+                                       maxlength="200">
+    </div>    </div>
+    <div class="field">
+      <label for="f_t_intro">Einleitung</label>
+            <textarea id="f_t_intro" name="t_intro" rows="2"
+                maxlength="800">Die Beispiele dienen der Orientierung. Sie sind weder Diagnosen noch Wirkversprechen.</textarea>
+    </div>    <div class="repeater" data-name="themes">
+      <div class="rep-rows">
+        <div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_themes_0_title">Thema</label>
+                          <input type="text" id="r_themes_0_title" name="themes[0][title]" value="Nähe und Eigenständigkeit" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_themes_0_text">Beschreibung</label>
+                          <textarea id="r_themes_0_text" name="themes[0][text]" rows="2" maxlength="30000">Wie Verbundenheit und persönlicher Freiraum miteinander bestehen können.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_themes_1_title">Thema</label>
+                          <input type="text" id="r_themes_1_title" name="themes[1][title]" value="Wünsche und Grenzen" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_themes_1_text">Beschreibung</label>
+                          <textarea id="r_themes_1_text" name="themes[1][text]" rows="2" maxlength="30000">Eine Sprache finden für das, was du möchtest – und für das, was nicht stimmig ist.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_themes_2_title">Thema</label>
+                          <input type="text" id="r_themes_2_title" name="themes[2][title]" value="Erotik und Alltag" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_themes_2_text">Beschreibung</label>
+                          <textarea id="r_themes_2_text" name="themes[2][text]" rows="2" maxlength="30000">Was Begehren zwischen Vertrautheit, Gewohnheit, Spannung und Neugier brauchen kann.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_themes_3_title">Thema</label>
+                          <input type="text" id="r_themes_3_title" name="themes[3][title]" value="Männliche und weibliche Qualitäten" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_themes_3_text">Beschreibung</label>
+                          <textarea id="r_themes_3_text" name="themes[3][text]" rows="2" maxlength="30000">Als offene Bilder für Präsenz, Initiative, Empfänglichkeit oder Hingabe – niemals als starre Geschlechterrollen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_themes_4_title">Thema</label>
+                          <input type="text" id="r_themes_4_title" name="themes[4][title]" value="Scham und Sprachlosigkeit" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_themes_4_text">Beschreibung</label>
+                          <textarea id="r_themes_4_text" name="themes[4][text]" rows="2" maxlength="30000">Behutsam Worte finden für Themen, die sonst leicht im Verborgenen bleiben.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_themes_5_title">Thema</label>
+                          <input type="text" id="r_themes_5_title" name="themes[5][title]" value="Veränderung" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_themes_5_text">Beschreibung</label>
+                          <textarea id="r_themes_5_text" name="themes[5][text]" rows="2" maxlength="30000">Alte Muster bemerken und kleine, selbstbestimmte Schritte in eine neue Richtung erproben.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div>      </div>
+      <template class="rep-template"><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_themes_I_title">Thema</label>
+                          <input type="text" id="r_themes_I_title" name="themes[__I__][title]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_themes_I_text">Beschreibung</label>
+                          <textarea id="r_themes_I_text" name="themes[__I__][text]" rows="2" maxlength="30000"></textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div></template>
+      <div class="rep-actions">
+        <button class="btn btn-ghost btn-sm rep-add" type="button"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg> Thema hinzufügen</button>
+        <noscript><button class="btn btn-ghost btn-sm" type="submit" name="add_row" value="themes">Leeren Eintrag anhängen</button></noscript>
+      </div>
+    </div>  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h2>Ablauf</h2>
+      <div class="field">
+      <label class="switch" for="f_p_on">
+        <input type="hidden" name="p_on" value="0">
+        <input type="checkbox" id="f_p_on" name="p_on" value="1" checked>
+        <span>Abschnitt anzeigen</span>
+      </label>
+          </div>    </div>
+    <div class="grid-2">
+      <div class="field">
+      <label for="f_p_tag">Kleine Zeile darüber</label>
+            <input type="text" id="f_p_tag" name="p_tag" value="So beginnen wir"
+                                       maxlength="80">
+    </div>      <div class="field">
+      <label for="f_p_title">Überschrift</label>
+            <input type="text" id="f_p_title" name="p_title" value="Klar, ruhig und &lt;em&gt;unverbindlich&lt;/em&gt;"
+                                       maxlength="200">
+    </div>    </div>
+    <div class="field">
+      <label for="f_p_intro">Einleitung</label>
+            <textarea id="f_p_intro" name="p_intro" rows="2"
+                maxlength="800">Die Website selbst schließt keinen Vertrag und bucht keinen Termin.</textarea>
+    </div>    <div class="repeater" data-name="steps">
+      <div class="rep-rows">
+        <div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_0_nr">Nummer</label>
+                          <input type="text" id="r_steps_0_nr" name="steps[0][nr]" value="01" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_0_title">Schritt</label>
+                          <input type="text" id="r_steps_0_title" name="steps[0][title]" value="Kurz anfragen" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_steps_0_text">Beschreibung</label>
+                          <textarea id="r_steps_0_text" name="steps[0][text]" rows="2" maxlength="30000">Per Formular oder Telefon – bitte zunächst ohne intime Details oder medizinische Angaben.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_1_nr">Nummer</label>
+                          <input type="text" id="r_steps_1_nr" name="steps[1][nr]" value="02" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_1_title">Schritt</label>
+                          <input type="text" id="r_steps_1_title" name="steps[1][title]" value="Fragebogen ausfüllen" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_steps_1_text">Beschreibung</label>
+                          <textarea id="r_steps_1_text" name="steps[1][text]" rows="2" maxlength="30000">Vor dem ersten Termin bitte ich dich um einen persönlichen Fragebogen. Er hilft mir, dich zu verstehen – und dir, dich zu sortieren. Freiwillig bleibt, was du nicht beantworten möchtest.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_2_nr">Nummer</label>
+                          <input type="text" id="r_steps_2_nr" name="steps[2][nr]" value="03" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_2_title">Schritt</label>
+                          <input type="text" id="r_steps_2_title" name="steps[2][title]" value="Rahmen klären" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_steps_2_text">Beschreibung</label>
+                          <textarea id="r_steps_2_text" name="steps[2][text]" rows="2" maxlength="30000">Wir besprechen Anliegen, Zuständigkeit, Format, Dauer, Honorar und Bedingungen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_3_nr">Nummer</label>
+                          <input type="text" id="r_steps_3_nr" name="steps[3][nr]" value="04" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_3_title">Schritt</label>
+                          <input type="text" id="r_steps_3_title" name="steps[3][title]" value="Bewusst entscheiden" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_steps_3_text">Beschreibung</label>
+                          <textarea id="r_steps_3_text" name="steps[3][text]" rows="2" maxlength="30000">Erst wenn alles klar ist und beide Seiten zustimmen, wird ein Termin verbindlich.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_4_nr">Nummer</label>
+                          <input type="text" id="r_steps_4_nr" name="steps[4][nr]" value="05" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_4_title">Schritt</label>
+                          <input type="text" id="r_steps_4_title" name="steps[4][title]" value="In Ruhe begegnen" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_steps_4_text">Beschreibung</label>
+                          <textarea id="r_steps_4_text" name="steps[4][text]" rows="2" maxlength="30000">Du bestimmst, was du ansprechen möchtest und welches Tempo für dich passt.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div>      </div>
+      <template class="rep-template"><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_I_nr">Nummer</label>
+                          <input type="text" id="r_steps_I_nr" name="steps[__I__][nr]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_steps_I_title">Schritt</label>
+                          <input type="text" id="r_steps_I_title" name="steps[__I__][title]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_steps_I_text">Beschreibung</label>
+                          <textarea id="r_steps_I_text" name="steps[__I__][text]" rows="2" maxlength="30000"></textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div></template>
+      <div class="rep-actions">
+        <button class="btn btn-ghost btn-sm rep-add" type="button"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg> Schritt hinzufügen</button>
+        <noscript><button class="btn btn-ghost btn-sm" type="submit" name="add_row" value="steps">Leeren Eintrag anhängen</button></noscript>
+      </div>
+    </div>  </div>
+
+  <div class="sticky-save">
+    <button class="btn btn-primary" type="submit">Änderungen speichern</button>
+    <a class="btn btn-ghost" href="../index.html#begleitung" target="_blank" rel="noopener">Website ansehen</a>
+  </div>
+</form>
+
+    <footer class="main-foot">
+      <span>Änderungen wirken sofort auf der Website.</span>
+      <span>Freitag, 21. August 2026, 09:13 Uhr</span>
+    </footer>
+  </main>
+</div>
+<script src="../assets/admin.js?v=3" defer></script>
+</body>
+</html>

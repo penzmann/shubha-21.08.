@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Startseite · Verwaltung</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/admin.css?v=3">
+<style>
+/* nur in der Vorschau */
+.gh-banner{background:#3E2C21;color:#F2E5D7;padding:.7rem 1.2rem;font:14px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
+.gh-banner strong{color:#fff}
+.gh-banner a{color:#DCC3AA;margin-left:.4rem}
+.gh-index-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));margin-top:1.2rem}
+.gh-index-grid a{display:block;padding:1rem 1.2rem;background:#fff;border:1px solid rgba(83,59,44,.10);border-radius:16px;text-decoration:none;box-shadow:0 1px 2px rgba(83,59,44,.05),0 3px 10px rgba(83,59,44,.05);transition:transform .18s,border-color .18s}
+.gh-index-grid a:hover{transform:translateY(-2px);border-color:rgba(83,59,44,.25)}
+.gh-index-grid strong{display:block;font-family:var(--serif);font-weight:500;font-size:1.05rem;color:var(--b-900)}
+.gh-index-grid small{color:var(--text-mute);font-size:.88rem}
+</style></head>
+<body><div class="gh-banner"><strong>Vorschau</strong> · Statische Ansicht der fertigen Website. Formulare, Karte und Verwaltung sind hier ohne Funktion – sie brauchen den Webserver mit PHP. <a href="../uebersicht.html">Alle Seiten</a></div>
+<a class="skip" href="#admin-main">Zum Inhalt springen</a>
+<div class="shell">
+
+  <aside class="side" id="adminSide">
+    <a class="side-brand" href="../admin/uebersicht.html">
+      <span class="mark">S</span>
+      <span>
+        <strong>Shubha Stumptner</strong>
+        <small>Verwaltung</small>
+      </span>
+    </a>
+
+    <nav aria-label="Verwaltung">
+              <p class="side-group">Überblick</p>
+        <ul>
+                      <li>
+              <a href="../admin/uebersicht.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg><span>Startseite des Panels</span>
+              </a>
+            </li>
+                  </ul>
+              <p class="side-group">Inhalte</p>
+        <ul>
+                      <li>
+              <a href="../admin/startseite.html" class="is-active" aria-current="page">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3.5H7.5a2 2 0 00-2 2v13a2 2 0 002 2h9a2 2 0 002-2V8z"/><path d="M14 3.5V8h4.5M9 13h6M9 16.5h4"/></svg><span>Startseite</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/ueber-mich.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7-4.4-7-9.3A4 4 0 0112 8.3 4 4 0 0119 10.7c0 4.9-7 9.3-7 9.3z"/></svg><span>Über mich</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/begleitung.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 4C10 4 4 9 4 16c0 2 .7 3.4.7 3.4S8 12 17 9c0 0-6.5 3.3-9.8 10.6C11 21 20 19 20 4z"/></svg><span>Begleitung &amp; Themen</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/impulse.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 6.5c-3 1.5-4.5 4-4.5 7.5A3.5 3.5 0 108.5 10M20 6.5c-3 1.5-4.5 4-4.5 7.5A3.5 3.5 0 1019 10"/></svg><span>Impulse</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/fragen.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8v.5"/></svg><span>Häufige Fragen</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/kontakt.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Kontakt &amp; Karte</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/erkunden.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg><span>Reiter zum Erkunden</span>
+              </a>
+            </li>
+                  </ul>
+              <p class="side-group">Fragebogen</p>
+        <ul>
+                      <li>
+              <a href="../admin/fragebogen.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3.5H7.5a2 2 0 00-2 2v13a2 2 0 002 2h9a2 2 0 002-2V8z"/><path d="M14 3.5V8h4.5M9 13h6M9 16.5h4"/></svg><span>Fragen bearbeiten</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/eingaenge.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.6 7l8.4 6 8.4-6"/></svg><span>Eingänge</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/links.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13.5a4 4 0 006 .5l2.5-2.5a4.2 4.2 0 00-6-6L11 7"/><path d="M14 10.5a4 4 0 00-6-.5L5.5 12.5a4.2 4.2 0 006 6L13 17"/></svg><span>Persönliche Links</span>
+              </a>
+            </li>
+                  </ul>
+              <p class="side-group">Einstellungen</p>
+        <ul>
+                      <li>
+              <a href="../admin/darstellung.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="2.6"/><path d="M12 9.4V5m0 14v-4.4M14.6 12H19M5 12h4.4M13.9 10.1l3.1-3.1M7 17l3.1-3.1M13.9 13.9l3.1 3.1M7 7l3.1 3.1"/></svg><span>Darstellung</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/recht.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/></svg><span>Recht &amp; Freigabe</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/versionen.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg><span>Frühere Textstände</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/email.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.6 7l8.4 6 8.4-6"/></svg><span>E-Mail-Versand</span>
+              </a>
+            </li>
+                      <li>
+              <a href="../admin/sicherheit.html">
+                <svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/></svg><span>Sicherheit</span>
+              </a>
+            </li>
+                  </ul>
+          </nav>
+
+    <div class="side-foot">
+      <a href="../index.html" target="_blank" rel="noopener"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5"/></svg> Website ansehen</a>
+      <form method="post" action="../admin/uebersicht.html" class="logout-form" onsubmit="return false" data-preview="1"><input type="hidden" name="csrf_token" value="46c564b0c8dd66daea687f524c6fd91af16ff8089cdb5145312e37e2279c3dca"><input type="hidden" name="_content_revision" value="98370d46c01cf1245fd0d4b0cf406348de588bc19d5cf1cba0da03428f0323d6"><button type="submit"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/></svg> Abmelden</button></form>
+      <p class="muted">Angemeldet als probe</p>
+    </div>
+  </aside>
+
+  <main class="main" id="admin-main">
+    <header class="main-head">
+      <button class="side-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="adminSide"><span></span></button>
+      <h1>Startseite</h1>
+    </header>
+
+    
+<p class="hint">
+  Hier stehen alle Texte der Startseite. <strong>Kursiv</strong> gesetzte Wörter in Überschriften werden
+  mit <code>&lt;em&gt;Wort&lt;/em&gt;</code> markiert. Leere Zeilen im Fließtext erzeugen einen neuen Absatz.
+</p>
+
+<form method="post" data-guard onsubmit="return false" data-preview="1">
+  <input type="hidden" name="csrf_token" value="46c564b0c8dd66daea687f524c6fd91af16ff8089cdb5145312e37e2279c3dca"><input type="hidden" name="_content_revision" value="98370d46c01cf1245fd0d4b0cf406348de588bc19d5cf1cba0da03428f0323d6">
+  <div class="card">
+    <h2>Name und Untertitel</h2>
+    <p class="card-intro">Erscheint in der Kopfzeile, in der Fußzeile und im Browser-Tab.</p>
+    <div class="grid-2">
+      <div class="field">
+      <label for="f_site_name">Name</label>
+            <input type="text" id="f_site_name" name="site_name" value="Shubha Stumptner"
+                                       maxlength="120">
+    </div>      <div class="field">
+      <label for="f_site_tagline">Untertitel</label>
+            <input type="text" id="f_site_tagline" name="site_tagline" value="Sexual- und Bewusstseinscoaching in Linz"
+                                       maxlength="160">
+    </div>    </div>
+    <div class="field">
+      <label for="f_site_claim">Satz in der Fußzeile</label>
+            <input type="text" id="f_site_claim" name="site_claim" value="Ein achtsamer Raum für ehrliche Begegnung."
+                                       maxlength="300">
+    </div>  </div>
+
+  <div class="card">
+    <h2>Auftakt (ganz oben)</h2>
+    <div class="field">
+      <label for="f_hero_eyebrow">Kleine Zeile darüber</label>
+            <input type="text" id="f_hero_eyebrow" name="hero_eyebrow" value="Linz · Peter-Behrens-Platz"
+                                       maxlength="160">
+    </div>    <div class="grid-3">
+      <div class="field">
+      <label for="f_hero_pre">Überschrift, Teil 1</label>
+            <input type="text" id="f_hero_pre" name="hero_pre" value="Ein Raum, in dem du"
+                                       maxlength="160">
+    </div>      <div class="field">
+      <label for="f_hero_em">Teil 2 (kursiv hervorgehoben)</label>
+            <input type="text" id="f_hero_em" name="hero_em" value="nicht funktionieren musst"
+                                       maxlength="160">
+    </div>      <div class="field">
+      <label for="f_hero_post">Teil 3 (optional)</label>
+            <input type="text" id="f_hero_post" name="hero_post" value=""
+                                       maxlength="160">
+    </div>    </div>
+    <div class="field">
+      <label for="f_hero_sub">Einleitungstext</label>
+            <textarea id="f_hero_sub" name="hero_sub" rows="3"
+                maxlength="600">Für Fragen rund um Nähe, Beziehung, Sexualität, Selbstwahrnehmung und lebendige Erotik – achtsam, wertschätzend und in deinem Tempo.</textarea>
+    </div>    <div class="field">
+      <label for="f_hero_quote">Zitat im Kasten rechts</label>
+            <textarea id="f_hero_quote" name="hero_quote" rows="3"
+                maxlength="600">Ich glaube nicht, dass Menschen repariert werden müssen. Ich glaube, dass wir uns danach sehnen, wirklich gesehen zu werden.</textarea>
+    </div>    <div class="grid-2">
+      <div class="field">
+      <label for="f_hero_cta1">Beschriftung Hauptschaltfläche</label>
+            <input type="text" id="f_hero_cta1" name="hero_cta1" value="Unverbindlich anfragen"
+                                       maxlength="60">
+    </div>      <div class="field">
+      <label for="f_hero_cta2">Beschriftung zweite Schaltfläche</label>
+            <input type="text" id="f_hero_cta2" name="hero_cta2" value="Meine Haltung kennenlernen"
+                                       maxlength="60">
+    </div>    </div>
+  </div>
+
+  <div class="card">
+    <h2>Vertrauensleiste</h2>
+    <p class="card-intro">Der dunkle Streifen direkt unter dem Auftakt. Drei Einträge wirken am ruhigsten.</p>
+    <div class="repeater" data-name="trust">
+      <div class="rep-rows">
+        <div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_trust_0_icon">Symbol</label>
+                          <select id="r_trust_0_icon" name="trust[0][icon]">
+                                  <option value="shield" selected>shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_trust_0_title">Titel</label>
+                          <input type="text" id="r_trust_0_title" name="trust[0][title]" value="Diskret" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_trust_0_text">Text</label>
+                          <textarea id="r_trust_0_text" name="trust[0][text]" rows="2" maxlength="30000">Ich gehe mit persönlichen Anliegen respektvoll, diskret und datensparsam um.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_trust_1_icon">Symbol</label>
+                          <select id="r_trust_1_icon" name="trust[1][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand" selected>hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_trust_1_title">Titel</label>
+                          <input type="text" id="r_trust_1_title" name="trust[1][title]" value="Ohne vorschnelle Bewertung" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_trust_1_text">Text</label>
+                          <textarea id="r_trust_1_text" name="trust[1][text]" rows="2" maxlength="30000">Du darfst mit deinen Fragen da sein, ohne dich erklären oder rechtfertigen zu müssen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_trust_2_icon">Symbol</label>
+                          <select id="r_trust_2_icon" name="trust[2][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock" selected>clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_trust_2_title">Titel</label>
+                          <input type="text" id="r_trust_2_title" name="trust[2][title]" value="In deinem Tempo" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_trust_2_text">Text</label>
+                          <textarea id="r_trust_2_text" name="trust[2][text]" rows="2" maxlength="30000">Du entscheidest jederzeit, was du ansprechen möchtest und wo deine Grenzen liegen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div>      </div>
+      <template class="rep-template"><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_trust_I_icon">Symbol</label>
+                          <select id="r_trust_I_icon" name="trust[__I__][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_trust_I_title">Titel</label>
+                          <input type="text" id="r_trust_I_title" name="trust[__I__][title]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_trust_I_text">Text</label>
+                          <textarea id="r_trust_I_text" name="trust[__I__][text]" rows="2" maxlength="30000"></textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div></template>
+      <div class="rep-actions">
+        <button class="btn btn-ghost btn-sm rep-add" type="button"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg> Punkt hinzufügen</button>
+        <noscript><button class="btn btn-ghost btn-sm" type="submit" name="add_row" value="trust">Leeren Eintrag anhängen</button></noscript>
+      </div>
+    </div>  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h2>„Erkennst du dich wieder?“</h2>
+      <div class="field">
+      <label class="switch" for="f_reco_on">
+        <input type="hidden" name="reco_on" value="0">
+        <input type="checkbox" id="f_reco_on" name="reco_on" value="1" checked>
+        <span>Abschnitt anzeigen</span>
+      </label>
+          </div>    </div>
+    <div class="grid-2">
+      <div class="field">
+      <label for="f_reco_tag">Kleine Zeile darüber</label>
+            <input type="text" id="f_reco_tag" name="reco_tag" value="Vielleicht kennst du das"
+                                       maxlength="80">
+    </div>      <div class="field">
+      <label for="f_reco_title">Überschrift</label>
+      <p class="help">Kursiv: &lt;em&gt;…&lt;/em&gt;</p>      <input type="text" id="f_reco_title" name="reco_title" value="Wenn etwas Wichtiges &lt;em&gt;leiser geworden&lt;/em&gt; ist"
+                                       maxlength="200">
+    </div>    </div>
+    <div class="field">
+      <label for="f_reco_intro">Einleitung</label>
+            <textarea id="f_reco_intro" name="reco_intro" rows="3"
+                maxlength="800">Nicht jedes Anliegen beginnt mit einer Krise. Manchmal ist zuerst nur das Gefühl da, dass Nähe, Lebendigkeit oder Verbindung fehlen.</textarea>
+    </div>    <div class="field">
+      <label for="f_reco_items">Die einzelnen Zeilen</label>
+      <p class="help">Eine Aussage pro Zeile.</p>      <textarea id="f_reco_items" name="reco_items" rows="8"
+                maxlength="4000">Ihr mögt euch – und trotzdem fühlt sich eure Beziehung zunehmend wie Organisation an.
+Du sehnst dich nach Nähe und bemerkst zugleich, wie schwer es ist, dich wirklich zu zeigen.
+Zwischen Sicherheit und Begehren scheint etwas verloren gegangen zu sein.
+Du möchtest deine Wünsche oder Grenzen aussprechen, findest aber noch keine passenden Worte.
+Du fragst dich, welche Vorstellungen von Männlichkeit, Weiblichkeit oder Beziehung wirklich zu dir gehören.
+Du möchtest Sexualität nicht leisten, sondern wieder als lebendige Begegnung erfahren.</textarea>
+    </div>    <div class="field">
+      <label for="f_reco_cta">Satz darunter</label>
+            <input type="text" id="f_reco_cta" name="reco_cta" value="Du musst dein Anliegen noch nicht fertig sortiert haben. Ein erster kurzer Kontakt genügt."
+                                       maxlength="300">
+    </div>  </div>
+
+  <div class="card">
+    <h2>Kurzvorstellung</h2>
+    <p class="card-intro">Der Abschnitt mit Foto auf der Startseite. Die ausführliche Seite wird unter „Über mich“ bearbeitet.</p>
+    <div class="field">
+      <label for="f_about_title">Überschrift</label>
+            <input type="text" id="f_about_title" name="about_title" value="Ich bin Shubha."
+                                       maxlength="120">
+    </div>    <div class="field">
+      <label for="f_about_lead">Hervorgehobener erster Satz</label>
+            <textarea id="f_about_lead" name="about_lead" rows="2"
+                maxlength="600">Mich interessieren keine perfekten Menschen. Mich interessieren echte Menschen.</textarea>
+    </div>    <div class="field">
+      <label for="f_about_text">Fließtext</label>
+      <p class="help">Leerzeile = neuer Absatz.</p>      <textarea id="f_about_text" name="about_text" rows="8"
+                maxlength="4000">Ich glaube, dass Veränderung dort beginnt, wo wir aufhören, Rollen zu spielen, und den Mut finden, uns mit dem zu zeigen, was wirklich da ist.
+
+Sexualität ist für mich nicht das Ziel. Sie kann eine Tür sein – zu Lebendigkeit, Vertrauen, Selbstwahrnehmung und echter Verbindung.
+
+Ich komme nicht mit fertigen Antworten. Ich öffne einen Raum, in dem du deinen eigenen Antworten begegnen kannst.</textarea>
+    </div>    <div class="field">
+      <label for="f_about_link">Beschriftung der Schaltfläche</label>
+            <input type="text" id="f_about_link" name="about_link" value="Mehr über mich"
+                                       maxlength="80">
+    </div>  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h2>Haltung</h2>
+      <div class="field">
+      <label class="switch" for="f_values_on">
+        <input type="hidden" name="values_on" value="0">
+        <input type="checkbox" id="f_values_on" name="values_on" value="1" checked>
+        <span>Abschnitt anzeigen</span>
+      </label>
+          </div>    </div>
+    <div class="grid-2">
+      <div class="field">
+      <label for="f_values_tag">Kleine Zeile darüber</label>
+            <input type="text" id="f_values_tag" name="values_tag" value="Meine Haltung"
+                                       maxlength="80">
+    </div>      <div class="field">
+      <label for="f_values_title">Überschrift</label>
+            <input type="text" id="f_values_title" name="values_title" value="Was diesen Raum &lt;em&gt;trägt&lt;/em&gt;"
+                                       maxlength="200">
+    </div>    </div>
+    <div class="field">
+      <label for="f_values_intro">Einleitung</label>
+            <textarea id="f_values_intro" name="values_intro" rows="2"
+                maxlength="800">Vertrauen entsteht nicht durch große Versprechen, sondern durch Klarheit, Respekt und verlässliche Grenzen.</textarea>
+    </div>    <div class="repeater" data-name="values">
+      <div class="rep-rows">
+        <div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_0_icon">Symbol</label>
+                          <select id="r_values_0_icon" name="values[0][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock" selected>lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_0_title">Titel</label>
+                          <input type="text" id="r_values_0_title" name="values[0][title]" value="Respektvoll und diskret" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_values_0_text">Text</label>
+                          <textarea id="r_values_0_text" name="values[0][text]" rows="2" maxlength="30000">Mit persönlichen Themen gehe ich respektvoll, diskret und datensparsam um. Den genauen rechtlichen Rahmen klären wir vor Beginn transparent.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_1_icon">Symbol</label>
+                          <select id="r_values_1_icon" name="values[1][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle" selected>circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_1_title">Titel</label>
+                          <input type="text" id="r_values_1_title" name="values[1][title]" value="Ohne Bewertung" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_values_1_text">Text</label>
+                          <textarea id="r_values_1_text" name="values[1][text]" rows="2" maxlength="30000">Du musst nichts beweisen und dich für dein Erleben nicht schämen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_2_icon">Symbol</label>
+                          <select id="r_values_2_icon" name="values[2][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf" selected>leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_2_title">Titel</label>
+                          <input type="text" id="r_values_2_title" name="values[2][title]" value="Selbstbestimmt" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_values_2_text">Text</label>
+                          <textarea id="r_values_2_text" name="values[2][text]" rows="2" maxlength="30000">Du kannst Fragen, Impulse oder Übungen jederzeit ablehnen oder unterbrechen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_3_icon">Symbol</label>
+                          <select id="r_values_3_icon" name="values[3][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow" selected>rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_3_title">Titel</label>
+                          <input type="text" id="r_values_3_title" name="values[3][title]" value="Offen für Vielfalt" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_values_3_text">Text</label>
+                          <textarea id="r_values_3_text" name="values[3][text]" rows="2" maxlength="30000">Geschlecht, Orientierung und Beziehungsform werden nicht bewertet oder normiert.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_4_icon">Symbol</label>
+                          <select id="r_values_4_icon" name="values[4][icon]">
+                                  <option value="shield" selected>shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_4_title">Titel</label>
+                          <input type="text" id="r_values_4_title" name="values[4][title]" value="Klare Grenzen" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_values_4_text">Text</label>
+                          <textarea id="r_values_4_text" name="values[4][text]" rows="2" maxlength="30000">Es gibt keine sexuellen Handlungen, keine Nacktheit und keine körperliche Untersuchung.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_5_icon">Symbol</label>
+                          <select id="r_values_5_icon" name="values[5][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart" selected>heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_5_title">Titel</label>
+                          <input type="text" id="r_values_5_title" name="values[5][title]" value="Menschlich" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_values_5_text">Text</label>
+                          <textarea id="r_values_5_text" name="values[5][text]" rows="2" maxlength="30000">Wärme und Mitgefühl verbinden sich mit ehrlicher Sprache und einem klaren Rahmen.</textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div>      </div>
+      <template class="rep-template"><div class="rep-row">
+      <div class="rep-handle" aria-hidden="true">
+        <button class="rep-up"   type="button" title="Nach oben">↑</button>
+        <button class="rep-down" type="button" title="Nach unten">↓</button>
+      </div>
+      <div class="rep-fields">
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_I_icon">Symbol</label>
+                          <select id="r_values_I_icon" name="values[__I__][icon]">
+                                  <option value="shield">shield</option>
+                                  <option value="hand">hand</option>
+                                  <option value="clock">clock</option>
+                                  <option value="lock">lock</option>
+                                  <option value="circle">circle</option>
+                                  <option value="leaf">leaf</option>
+                                  <option value="rainbow">rainbow</option>
+                                  <option value="heart">heart</option>
+                                  <option value="link">link</option>
+                                  <option value="spiral">spiral</option>
+                                  <option value="flower">flower</option>
+                                  <option value="monitor">monitor</option>
+                                  <option value="pin">pin</option>
+                                  <option value="bus">bus</option>
+                                  <option value="car">car</option>
+                                  <option value="mail">mail</option>
+                                  <option value="phone">phone</option>
+                                  <option value="doc">doc</option>
+                                  <option value="info">info</option>
+                                  <option value="quote">quote</option>
+                              </select>
+                      </div>
+                            <div class="rep-field">
+            <label class="rep-label" for="r_values_I_title">Titel</label>
+                          <input type="text" id="r_values_I_title" name="values[__I__][title]" value="" maxlength="500">
+                      </div>
+                            <div class="rep-field rep-wide">
+            <label class="rep-label" for="r_values_I_text">Text</label>
+                          <textarea id="r_values_I_text" name="values[__I__][text]" rows="2" maxlength="30000"></textarea>
+                      </div>
+              </div>
+      <button class="rep-del" type="button" title="Eintrag entfernen" aria-label="Eintrag entfernen">×</button>
+    </div></template>
+      <div class="rep-actions">
+        <button class="btn btn-ghost btn-sm rep-add" type="button"><svg class="" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg> Haltungspunkt hinzufügen</button>
+        <noscript><button class="btn btn-ghost btn-sm" type="submit" name="add_row" value="values">Leeren Eintrag anhängen</button></noscript>
+      </div>
+    </div>  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h2>„Was sich verändern darf“</h2>
+      <div class="field">
+      <label class="switch" for="f_vision_on">
+        <input type="hidden" name="vision_on" value="0">
+        <input type="checkbox" id="f_vision_on" name="vision_on" value="1" checked>
+        <span>Abschnitt anzeigen</span>
+      </label>
+          </div>    </div>
+    <div class="grid-2">
+      <div class="field">
+      <label for="f_vision_tag">Kleine Zeile darüber</label>
+            <input type="text" id="f_vision_tag" name="vision_tag" value="Mögliche Bewegungen"
+                                       maxlength="80">
+    </div>      <div class="field">
+      <label for="f_vision_title">Überschrift</label>
+            <input type="text" id="f_vision_title" name="vision_title" value="Was sich &lt;em&gt;zeigen&lt;/em&gt; darf"
+                                       maxlength="200">
+    </div>    </div>
+    <div class="field">
+      <label for="f_vision_intro">Einleitung</label>
+            <textarea id="f_vision_intro" name="vision_intro" rows="2"
+                maxlength="800">Keine Garantie und kein vorgegebenes Ziel – sondern mögliche Richtungen, die du selbst prüfst.</textarea>
+    </div>    <div class="field">
+      <label for="f_vision_items">Die einzelnen Punkte</label>
+      <p class="help">Ein Punkt pro Zeile.</p>      <textarea id="f_vision_items" name="vision_items" rows="8"
+                maxlength="4000">Eigene Bedürfnisse und Grenzen klarer wahrnehmen.
+Worte für Wünsche, Unsicherheit oder Sehnsucht finden.
+Nähe und Eigenständigkeit bewusster gestalten.
+Gewohnte Rollen und Vorstellungen freundlich hinterfragen.
+Neugier auf den eigenen Körper und die Beziehung wiederentdecken.
+Mit sich selbst aufmerksamer und weniger wertend umgehen.</textarea>
+    </div>  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h2>Impulse-Vorschau</h2>
+      <div class="field">
+      <label class="switch" for="f_imp_on">
+        <input type="hidden" name="imp_on" value="0">
+        <input type="checkbox" id="f_imp_on" name="imp_on" value="1" checked>
+        <span>Abschnitt anzeigen</span>
+      </label>
+          </div>    </div>
+    <p class="card-intro">Zeigt die ersten drei Beiträge. Die Beiträge selbst werden unter „Impulse“ bearbeitet.</p>
+    <div class="grid-2">
+      <div class="field">
+      <label for="f_imp_tag">Kleine Zeile darüber</label>
+            <input type="text" id="f_imp_tag" name="imp_tag" value="Gedankenräume"
+                                       maxlength="80">
+    </div>      <div class="field">
+      <label for="f_imp_title">Überschrift</label>
+            <input type="text" id="f_imp_title" name="imp_title" value="Sechs Impulse für &lt;em&gt;neue Perspektiven&lt;/em&gt;"
+                                       maxlength="200">
+    </div>    </div>
+    <div class="field">
+      <label for="f_imp_intro">Einleitung</label>
+            <textarea id="f_imp_intro" name="imp_intro" rows="3"
+                maxlength="800">Diese persönlichen Reflexionen laden dazu ein, Nähe, Beziehung, Sexualität und gelebte Erotik aus unterschiedlichen Blickwinkeln zu betrachten. Sie erheben keinen Anspruch auf allgemeine Gültigkeit und ersetzen keine individuelle fachliche Abklärung.</textarea>
+    </div>  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h2>Abschluss</h2>
+      <div class="field">
+      <label class="switch" for="f_closing_on">
+        <input type="hidden" name="closing_on" value="0">
+        <input type="checkbox" id="f_closing_on" name="closing_on" value="1" checked>
+        <span>Abschnitt anzeigen</span>
+      </label>
+          </div>    </div>
+    <div class="field">
+      <label for="f_closing_quote">Zitat</label>
+      <p class="help">Zeilenumbruch mit &lt;br&gt;</p>      <textarea id="f_closing_quote" name="closing_quote" rows="3"
+                maxlength="600">Du musst noch nicht wissen, wie du alles sagen sollst.&lt;br&gt;Ein kurzer erster Satz genügt.</textarea>
+    </div>    <div class="field">
+      <label for="f_closing_cta">Beschriftung der Schaltfläche</label>
+            <input type="text" id="f_closing_cta" name="closing_cta" value="Unverbindlich anfragen"
+                                       maxlength="60">
+    </div>  </div>
+
+  <div class="sticky-save">
+    <button class="btn btn-primary" type="submit">Änderungen speichern</button>
+    <a class="btn btn-ghost" href="../index.html" target="_blank" rel="noopener">Website ansehen</a>
+  </div>
+</form>
+
+    <footer class="main-foot">
+      <span>Änderungen wirken sofort auf der Website.</span>
+      <span>Freitag, 21. August 2026, 09:13 Uhr</span>
+    </footer>
+  </main>
+</div>
+<script src="../assets/admin.js?v=3" defer></script>
+</body>
+</html>
